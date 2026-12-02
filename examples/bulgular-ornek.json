@@ -1,0 +1,15 @@
+{
+  "makale": "Örnek makale",
+  "tur": 1,
+  "uygulanamaz": ["K14"],
+  "bulgular": [
+    {"kod": "K1-01", "onem": "kritik", "konum": "Tablo 3 / Özet", "sorun": "F1 tabloda 0,873, özette %89,1"},
+    {"kod": "K1-02", "onem": "onemli", "konum": "Tablo 2", "sorun": "Toplam satırı alt değerlerin toplamıyla uyuşmuyor"},
+    {"kod": "K3-01", "onem": "onemli", "konum": "Kaynakça [7]", "sorun": "Yayın yılı 2020 değil 2019"},
+    {"kod": "K4-01", "onem": "kucuk", "konum": "s. 2", "sorun": "Gereksiz nokta"},
+    {"kod": "K4-02", "onem": "kucuk", "konum": "s. 4", "sorun": "ANN ilk kullanımda açılmamış"},
+    {"kod": "K7-01", "onem": "onemli", "konum": "Bölüm 3.1", "sorun": "Hiperparametreler verilmemiş"},
+    {"kod": "K10-01", "onem": "kritik", "konum": "Bölüm 3.2", "sorun": "Normalizasyon bölmeden önce yapılmış"},
+    {"kod": "K12-01", "onem": "onemli", "konum": "Bölüm 5", "sorun": "Tablo 4'e gönderme, ilgili tablo Tablo 5"}
+  ]
+}
