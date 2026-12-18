@@ -48,6 +48,7 @@ Her kural her incelemede, envanterdeki tüm öğelere uygulanır. Her kural içi
 - Yöntem araştırma sorusuna uygun mu?
 - Tekrarlanabilir mi? Veri kaynağı, ön işleme, eğitim/doğrulama/test bölmesi, hiperparametreler, metrikler, donanım ve rastgele tohum belirtilmiş mi?
 - Tarif edilen yöntem ile sonuçlarda kullanıldığı anlaşılan yöntem aynı mı?
+- Ölçülen her değişkenin (özellik, ölçüt, gösterge) işlemsel tanımı metinde verilmiş mi? Kod erişilebilirse, değişkenin adı kodda hesaplanan büyüklükle örtüşüyor mu? (Örneğin "edilgen çatı oranı" adıyla cümle başına geçmiş zaman ortacı sayısı raporlanmış olabilir.)
 
 ### K8 — Bilimsellik
 - Hipotez veya araştırma sorusu açıkça yazılmış mı?
